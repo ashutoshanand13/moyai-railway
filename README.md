@@ -2,7 +2,7 @@
 
 Run [Moyai](https://github.com/BerriAI/moyai), the self-hosted background coding agent from the LiteLLM team, on Railway. Give it a task in chat, then close your laptop. The agent keeps working in its own cloud computer, and you can steer it, answer its questions and download its files from any browser.
 
-<!-- Deploy button: add the template link here once the template is created. -->
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/moyai?utm_medium=integration&utm_source=button&utm_campaign=moyai)
 
 ## About Hosting Moyai
 

@@ -34,3 +34,5 @@ A deploy from the template into a fresh project (`melodious-curiosity`), with pl
 One request right after go-live got Railway's edge "Application not found" 404. Every retry returned 200.
 
 Still to do before publishing: one real agent task with a real model key and Modal token.
+
+Published to the Railway marketplace on 29 Nov 2026 as "Moyai" (AI/ML): https://railway.com/deploy/moyai
