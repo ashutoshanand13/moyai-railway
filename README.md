@@ -54,12 +54,14 @@ Variables:
 
 ## How to Use Moyai After Deployment
 
-1. Wait for the first start. It downloads Temporal, so allow a few minutes.
+1. Wait for the first start, about 2 minutes. Until the web server is up, the URL returns 502.
 2. Open the Railway URL and sign in as `admin` with `WORKSPACE_PASSWORD` (Railway shows it under the service's **Variables**).
 3. Try a first task: "Create `/workspace/hello.py` that prints Hello from Moyai, run it, and save it for download." The chat should show the output and a file to download.
 4. Connect GitHub, Slack or other services under **Settings** when you need them.
 
 If a task fails straight away, check `LITELLM_API_BASE`, `AGENT_MODEL` and the Modal token pair first. The service starts without them, but tasks can't run.
+
+Resource use measured on Railway: about 520 MB of memory and almost no CPU when idle (roughly US$5–6 a month at Railway's list prices). Agent computers run on Modal and are billed there.
 
 ## Why Deploy Moyai on Railway?
 
