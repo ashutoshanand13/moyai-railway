@@ -20,3 +20,17 @@ Railway project `moyai-template-test` (new project; no other project touched). I
 Notes:
 - Railway marked deploys SUCCESS about 35 seconds before `/health` answered, and returned 502 in between. Set the health check path (`/health`) explicitly in the template composer, and expect a short 502 window during restarts.
 - Not tested: a real agent task. That needs a real model gateway key and a Modal token pair.
+
+## Deploy from the template (29 Nov 2026)
+
+Template `oIuhRi` (unpublished) was created in the composer with all 3 Template Guidelines passing: service icon, health check `/health`, and descriptions on all 10 variables. It has public HTTP on port 8787 and a volume at `/data`.
+
+A deploy from the template into a fresh project (`melodious-curiosity`), with placeholder gateway and Modal values, came up in about 2 minutes with no manual fixes:
+- A 24-character password was generated.
+- `MOYAI_PUBLIC_URL` resolved to the new domain.
+- Health returned 200, and requests without a login or with a wrong password got 401.
+- A foreign Origin got 403, and the correct password signed in with a Secure cookie.
+
+One request right after go-live got Railway's edge "Application not found" 404. Every retry returned 200.
+
+Still to do before publishing: one real agent task with a real model key and Modal token.

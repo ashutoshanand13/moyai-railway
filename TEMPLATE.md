@@ -4,7 +4,8 @@ Use these when creating the template (Workspace → Templates → New Template).
 
 ## Service: `moyai`
 
-- **Source:** GitHub repo `https://github.com/<owner>/moyai-railway` (branch `main`).
+- **Source:** GitHub repo `https://github.com/ashutoshanand13/moyai-railway` (branch `main`).
+- **Template:** created 29 Nov 2026, private code `oIuhRi` (https://railway.com/deploy/oIuhRi). Service name `moyai`, icon `icon.png` from this repo.
 - **Builder:** Dockerfile (from `railway.json`).
 - **Public networking:** HTTP, target port `8787`.
 - **Health check path:** `/health` (from `railway.json`), timeout 300 s for the first start.
